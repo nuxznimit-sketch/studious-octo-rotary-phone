@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "វត្តភូមិថ្មី — សេចក្តីសុខ និងសាមគ្គីភាព",
+  "short_name": "វត្តភូមិថ្មី",
+  "description": "ព័ត៌មានវត្ត និងសកម្មភាពបុណ្យរបស់វត្តភូមិថ្មី",
+  "lang": "km",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f8f2",
+  "theme_color": "#f7f8f2",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
